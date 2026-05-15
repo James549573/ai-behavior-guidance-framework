@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.1",
+  "template_id": "NEW-PROJECT-SCAFFOLD-v2",
+  "title": "新项目脚手架",
+  "note": "复制此模板或运行 init-project 建立新项目；默认纳入离线评审（review_flow_enabled=true）并自动执行首次检查输出缺项，运行开关默认关闭（runtime.enabled=false）。评审不启用运行。",
+  "project_defaults": {
+    "review_flow_enabled": true,
+    "review_flow_version": "v1.1",
+    "runtime": {
+      "enabled": false,
+      "mode": "默认关闭",
+      "switch": "待项目实现时填写显式关闭开关",
+      "runtime_enable_approved": false
+    },
+    "rules_version": "v1.0.0",
+    "external_watch": []
+  },
+  "review_template": {
+    "flow_id": "DEFAULT-REVIEW-FLOW-v1",
+    "flow_version": "v1.1",
+    "stages": {},
+    "priority_conflicts": [],
+    "exit_and_protection": {
+      "exit": [],
+      "original_capability_protection": [],
+      "stop_switch": "",
+      "rollback": ""
+    },
+    "approval": {
+      "status": "未评审",
+      "reviewer": null,
+      "approved_at": null,
+      "scope": "仅离线评审，不授权生产、运行或真实用户试验"
+    }
+  }
+}

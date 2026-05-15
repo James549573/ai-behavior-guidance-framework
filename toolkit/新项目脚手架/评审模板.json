@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.1",
+  "flow_id": "DEFAULT-REVIEW-FLOW-v1",
+  "flow_version": "v1.1",
+  "stages": {},
+  "priority_conflicts": [],
+  "exit_and_protection": {
+    "exit": [],
+    "original_capability_protection": [],
+    "stop_switch": "",
+    "rollback": ""
+  },
+  "approval": {
+    "status": "未评审",
+    "reviewer": null,
+    "approved_at": null,
+    "scope": "仅离线评审，不授权生产、运行或真实用户试验"
+  }
+}
